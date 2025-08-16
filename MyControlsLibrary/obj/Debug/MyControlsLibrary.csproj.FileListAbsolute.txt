@@ -1,0 +1,6 @@
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\bin\Debug\MyControlsLibrary.dll
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\bin\Debug\MyControlsLibrary.pdb
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.csproj.AssemblyReference.cache
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.csproj.CoreCompileInputs.cache
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.dll
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.pdb

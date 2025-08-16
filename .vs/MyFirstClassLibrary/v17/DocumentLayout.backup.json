@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69CE43A0-96CA-49AD-BC8A-65067A848519}|MyFirstClassLibrary\\MyFirstClassLibrary.csproj|c:\\users\\yasee\\source\\repos\\myfirstclasslibrary\\myfirstclasslibrary\\mytoolslibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CE43A0-96CA-49AD-BC8A-65067A848519}|MyFirstClassLibrary\\MyFirstClassLibrary.csproj|solutionrelative:myfirstclasslibrary\\mytoolslibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyToolsLibrary.cs",
+              "DocumentMoniker": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyFirstClassLibrary\\MyToolsLibrary.cs",
+              "RelativeDocumentMoniker": "MyFirstClassLibrary\\MyToolsLibrary.cs",
+              "ToolTip": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyFirstClassLibrary\\MyToolsLibrary.cs",
+              "RelativeToolTip": "MyFirstClassLibrary\\MyToolsLibrary.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T11:12:19.664Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
