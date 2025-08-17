@@ -83,23 +83,14 @@ namespace MyFirstClassLibrary
 
 
 
-        //this code the FileDialog and Folder or file -----------------------------------------------------------------
+        //this code the FileDialog , Folder and file -----------------------------------------------------------------
         //{
 
-        public static bool FolderExists(string destinationFolderPath)
-        {
-            //this is the code to check if the folder exists or not 
-            if (Directory.Exists(destinationFolderPath))
-            {
-                return true;
-            }
-         
-            return false;
-        }
+      
         public static bool FolderAdding(string destinationFolderPath)
         {
             //this is the code to check if the folder exists or not 
-            if (!FolderExists(destinationFolderPath))
+            if (!Directory.Exists(destinationFolderPath))
             {
                 //this is code to create the folder if it does not exist 
                 Directory.CreateDirectory(destinationFolderPath);
@@ -107,60 +98,48 @@ namespace MyFirstClassLibrary
                 return true;
             }
 
-            MessageBox.Show("هناك مشكله في الأنشاء ");
             return false;
         }
 
         public static bool FolderDeleting(string destinationFolderPath)
         {
                        //this is the code to check if the folder exists or not 
-            if (FolderExists(destinationFolderPath))
+            if (Directory.Exists(destinationFolderPath))
             {
                 //this is code to delete the folder if it exists 
                 Directory.Delete(destinationFolderPath, true);
                 return true;
             }
-            MessageBox.Show("هناك مشكله في الحذف ");
             return false;
         }
 
-        public static bool FileExists(string destinationFilePath)
-        {
-            //this is the code to check if the file exists or not 
-            if (File.Exists(destinationFilePath))
-            {
-                return true;
-            }
-            return false;
-        }
+     
         public static bool FileAdding(string destinationFilePath)
         {
             //this is the code to check if the file exists or not 
-            if (!FileExists(destinationFilePath))
+            if (!File.Exists(destinationFilePath))
             {
                 //this is code to create the file if it does not exist 
                 File.Create(destinationFilePath);
                 return true;
             }
-            MessageBox.Show("هناك مشكله في الأنشاء ");
             return false;
         }
        
         public  static bool FileDeleting(string destinationFilePath)
         {
             //this is the code to check if the file exists or not 
-            if (FileExists(destinationFilePath))
+            if (File.Exists(destinationFilePath))
             {
                 //this is code to delete the file if it exists 
                 File.Delete(destinationFilePath);
                 return true;
             }
-            MessageBox.Show("هناك مشكله في الحذف ");
             return false;
         }
 
 
-        public static string GetPahtFromDialog(OpenFileDialog FileDialog)
+        public static string GetPathFromDialog(OpenFileDialog FileDialog)
         {//take any Path you want have it 
             FileDialog.InitialDirectory = Environment.GetFolderPath(Environment.SpecialFolder.MyPictures);
             if (FileDialog.ShowDialog() == DialogResult.OK)
@@ -173,6 +152,54 @@ namespace MyFirstClassLibrary
 
         }
 
+        public static bool CobyFileToFolder(string sourceFilePath, string destinationFolderPath)
+        {
+            //this is the code to copy the file to the folder
+            if (File.Exists(sourceFilePath) && Directory.Exists(destinationFolderPath))
+            {
+                try
+                {
+                    string destinationFilePath = Path.Combine(destinationFolderPath, Path.GetFileName(sourceFilePath));
+                    File.Copy(sourceFilePath, destinationFilePath, true);
+                    return true;
+                }
+                catch (Exception ex)
+                {
+                    return false;
+                }
+            }
+            return false;
+        }
+        public static string GetPathCopyFileToFolder(string sourceFilePath, string destinationFolderPath)
+        {
+            if (File.Exists(sourceFilePath) && Directory.Exists(destinationFolderPath))
+            {
+                string destioationFilePath = Path.Combine(destinationFolderPath, Path.GetFileName(sourceFilePath));
+                try
+                {
+                    File.Copy(sourceFilePath, destioationFilePath, true);
+                    return destioationFilePath; //return the path of the copied file
+                }
+                catch (Exception ex)
+                {
+                    return null;
+                }
+
+            }
+            return null; //if the file or folder does not exist, return null
+        }
+
+
+        public static string GetPath(string sourceFilePath,string destinationFolderPath)
+        {
+                       //this is the code to get the path of the file
+            if (File.Exists(sourceFilePath) && Directory.Exists(destinationFolderPath))
+            {
+                string destioationFilePath = Path.Combine(destinationFolderPath, Path.GetFileName(sourceFilePath));
+                return destioationFilePath; //return the path of the file
+            }
+            return null; //if the file or folder does not exist, return null
+        }
 
         //}
 
