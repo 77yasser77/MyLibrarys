@@ -4,3 +4,8 @@ C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyCo
 C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.csproj.CoreCompileInputs.cache
 C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.dll
 C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.pdb
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\bin\Debug\MyFirstClassLibrary.dll
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\bin\Debug\MyFirstClassLibrary.pdb
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.UserControl1.resources
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyControlsLibrary.csproj.GenerateResource.cache
+C:\Users\yasee\source\repos\MyFirstClassLibrary\MyControlsLibrary\obj\Debug\MyContro.E84E652C.Up2Date

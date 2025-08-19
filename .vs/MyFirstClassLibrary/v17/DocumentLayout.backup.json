@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{69CE43A0-96CA-49AD-BC8A-65067A848519}|MyFirstClassLibrary\\MyFirstClassLibrary.csproj|c:\\users\\yasee\\source\\repos\\myfirstclasslibrary\\myfirstclasslibrary\\mytoolslibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{69CE43A0-96CA-49AD-BC8A-65067A848519}|MyFirstClassLibrary\\MyFirstClassLibrary.csproj|solutionrelative:myfirstclasslibrary\\mytoolslibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6B841F1-BDB1-4735-A38D-80218AED1AAC}|MyControlsLibrary\\MyControlsLibrary.csproj|c:\\users\\yasee\\source\\repos\\myfirstclasslibrary\\mycontrolslibrary\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6B841F1-BDB1-4735-A38D-80218AED1AAC}|MyControlsLibrary\\MyControlsLibrary.csproj|solutionrelative:mycontrolslibrary\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B841F1-BDB1-4735-A38D-80218AED1AAC}|MyControlsLibrary\\MyControlsLibrary.csproj|c:\\users\\yasee\\source\\repos\\myfirstclasslibrary\\mycontrolslibrary\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B841F1-BDB1-4735-A38D-80218AED1AAC}|MyControlsLibrary\\MyControlsLibrary.csproj|solutionrelative:mycontrolslibrary\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B841F1-BDB1-4735-A38D-80218AED1AAC}|MyControlsLibrary\\MyControlsLibrary.csproj|c:\\users\\yasee\\source\\repos\\myfirstclasslibrary\\mycontrolslibrary\\.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B841F1-BDB1-4735-A38D-80218AED1AAC}|MyControlsLibrary\\MyControlsLibrary.csproj|solutionrelative:mycontrolslibrary\\.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,20 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MyToolsLibrary.cs",
-              "DocumentMoniker": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyFirstClassLibrary\\MyToolsLibrary.cs",
-              "RelativeDocumentMoniker": "MyFirstClassLibrary\\MyToolsLibrary.cs",
-              "ToolTip": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyFirstClassLibrary\\MyToolsLibrary.cs*",
-              "RelativeToolTip": "MyFirstClassLibrary\\MyToolsLibrary.cs*",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAywIAAAABEAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": ".Designer.cs",
+              "DocumentMoniker": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyControlsLibrary\\.Designer.cs",
+              "RelativeDocumentMoniker": "MyControlsLibrary\\.Designer.cs",
+              "ToolTip": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyControlsLibrary\\.Designer.cs",
+              "RelativeToolTip": "MyControlsLibrary\\.Designer.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAWwFwAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T11:12:19.664Z",
+              "WhenOpened": "2025-08-19T06:47:01.624Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyControlsLibrary\\Image.cs",
+              "RelativeDocumentMoniker": "MyControlsLibrary\\Image.cs",
+              "ToolTip": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyControlsLibrary\\Image.cs",
+              "RelativeToolTip": "MyControlsLibrary\\Image.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAIA/wBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T05:54:29.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Image.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyControlsLibrary\\Image.cs",
+              "RelativeDocumentMoniker": "MyControlsLibrary\\Image.cs",
+              "ToolTip": "C:\\Users\\yasee\\source\\repos\\MyFirstClassLibrary\\MyControlsLibrary\\Image.cs [Design]",
+              "RelativeToolTip": "MyControlsLibrary\\Image.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T05:54:27.232Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }
